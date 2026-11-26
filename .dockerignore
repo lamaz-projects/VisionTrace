@@ -1,0 +1,6 @@
+venv
+__pycache__
+.git
+temp_uploads
+ela_result.jpg
+heatmap_result.jpg
